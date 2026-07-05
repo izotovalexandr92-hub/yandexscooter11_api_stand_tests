@@ -1,0 +1,1 @@
+# yandexscooter11_api_stand_tests
