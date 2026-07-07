@@ -1,4 +1,4 @@
-URL_SERVICE = "https://461feb06-8fae-4e92-b687-c1a770cf292f.serverhub.praktikum-services.ru"
+URL_SERVICE = "https://cb24697f-ef74-4ab3-8050-b8dfbc15e2f2.serverhub.praktikum-services.ru"
 DOC_PATH = "/docs/" 
 LOG_MAIN_PATH = "/var/www/backend/logs"
 CREATE_ORDER_PATH = "/api/v1/orders/"
